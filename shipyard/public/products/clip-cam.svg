@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="345" viewBox="0 0 460 345" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="0" x2="430" y2="345" gradientUnits="userSpaceOnUse"><stop stop-color="#D94F55"/><stop offset="1" stop-color="#FF9D8F"/></linearGradient>
+    <linearGradient id="camera" x1="135" y1="107" x2="324" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F5F8"/><stop offset="1" stop-color="#C5C9D4"/></linearGradient>
+    <linearGradient id="lens" x1="199" y1="144" x2="269" y2="216" gradientUnits="userSpaceOnUse"><stop stop-color="#546883"/><stop offset="1" stop-color="#101A2D"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h460v345H0z"/>
+  <circle cx="229" cy="170" r="126" fill="#FFF" fill-opacity=".1"/>
+  <path d="M78 275c43-19 85-28 125-27 43 0 85 10 143 30" stroke="#FFF" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/>
+  <g transform="rotate(7 230 173)">
+    <path d="M170 112h117l19 27h28c13 0 23 10 23 23v81c0 13-10 23-23 23H126c-13 0-23-10-23-23v-81c0-13 10-23 23-23h25l19-27Z" fill="url(#camera)" stroke="#FFF" stroke-width="5"/>
+    <path d="M151 142h156" stroke="#A1A7B3" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="230" cy="194" r="53" fill="#707A8C" stroke="#F7F7FA" stroke-width="8"/>
+    <circle cx="230" cy="194" r="40" fill="url(#lens)" stroke="#303B50" stroke-width="4"/>
+    <circle cx="230" cy="194" r="24" fill="#1B2940" stroke="#8496B1" stroke-width="3"/>
+    <circle cx="221" cy="184" r="8" fill="#C4E4FF" fill-opacity=".8"/>
+    <circle cx="314" cy="157" r="7" fill="#EB555D"/>
+    <rect x="140" y="256" width="180" height="12" rx="6" fill="#9EA5B2"/>
+    <path d="M176 266v17m108-17v17" stroke="#4A5160" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M351 72h42m-21-21v42" stroke="#FFF" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"/>
+</svg>
