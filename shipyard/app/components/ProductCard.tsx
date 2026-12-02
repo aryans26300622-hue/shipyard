@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Stars from "./Stars";
 import type { Product } from "../data/products";
+import { withBasePath } from "../lib/withBasePath";
 
 // The card takes one typed product as a prop. TypeScript checks every field.
 export default function ProductCard({ product }: { product: Product }) {
@@ -10,7 +11,7 @@ export default function ProductCard({ product }: { product: Product }) {
       <div className="card-art">
         {product.badge && <span className="card-badge">{product.badge}</span>}
         <Image
-          src={product.image}
+          src={withBasePath(product.image)}
           alt={product.name}
           width={460}
           height={345}

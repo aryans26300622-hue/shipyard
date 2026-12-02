@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import ProductCard from "../../components/ProductCard";
 import Stars from "../../components/Stars";
 import { getProduct, products, relatedProducts } from "../../data/products";
+import { withBasePath } from "../../lib/withBasePath";
 
 const Reviews = dynamic(() => import("./Reviews"), {
   loading: () => <p>Loading reviews…</p>,
@@ -23,6 +24,7 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const { id } = await params;
+  console.log("generateMetadata for product id:", id);
   const product = getProduct(id);
 
   if (!product) {
@@ -67,7 +69,7 @@ async function ProductDetails({
       <nav className="crumbs">
         <Link href="/">Home</Link>
         <span>/</span>
-        <Link href={`/#${product.category}`}>{product.category}</Link>
+        <Link href={`/${product.category}`}>{product.category}</Link>
         <span>/</span>
         <span className="crumbs-here">{product.name}</span>
       </nav>
@@ -76,7 +78,7 @@ async function ProductDetails({
         <div className="detail-art">
           {product.badge && <span className="card-badge">{product.badge}</span>}
           <Image
-            src={product.image}
+            src={withBasePath(product.image)}
             alt={product.name}
             width={460}
             height={345}
